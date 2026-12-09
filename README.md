@@ -1,8 +1,8 @@
 # The One-Sentence Debugging Rule
 
-[![make.fun](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)](https://make.fun/competitions/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
-[![make.fun entry](https://make.fun/badge/entry/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)](https://make.fun/competitions/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
-[![make.fun repo](https://make.fun/badge/repo/chuen4802-rgb/oneliner-debugging-rule)](https://github.com/chuen4802-rgb/oneliner-debugging-rule)
+[![make.fun · u-makoyo-del-the-one-sentence-debugging-rule-b76110ed](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+[![rank](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/chuen4802-rgb/oneliner-debugging-rule/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
+[![reward](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/chuen4802-rgb/oneliner-debugging-rule/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
 
 Entry for the [make.fun competition "The One-Sentence Debugging Rule"](https://make.fun/competitions/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed) — one sentence, 161 characters, no more, no less:
 
